@@ -1,8 +1,8 @@
 {
   "files": {
-    "main.js": "/rk-git-coder/colorPicker.git/static/js/main.00b54026.js",
-    "index.html": "/rk-git-coder/colorPicker.git/index.html",
-    "main.00b54026.js.map": "/rk-git-coder/colorPicker.git/static/js/main.00b54026.js.map"
+    "main.js": "/colorPicker/static/js/main.00b54026.js",
+    "index.html": "/colorPicker/index.html",
+    "main.00b54026.js.map": "/colorPicker/static/js/main.00b54026.js.map"
   },
   "entrypoints": [
     "static/js/main.00b54026.js"
